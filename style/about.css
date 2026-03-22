@@ -1,0 +1,296 @@
+/* ==============================================
+   MOVEIQ - about.css
+   Page-specific styles for about.html
+   Global styles live in: style/global.css
+   ============================================== */
+
+/* -- NAVBAR RESETS --
+   These cancel conflicting rules from any old
+   version of about.css. Without these, stale
+   rules like "flex-direction: column" on
+   .nav-container or .nav-links will break the
+   hamburger menu injected by navbar.js.        */
+.nav-container {
+  flex-direction: row !important;
+  gap: 0 !important;
+  padding: 0 !important;
+}
+
+.nav-links {
+  flex-direction: row !important;
+  align-items: center !important;
+}
+
+
+/* -- INTRO -- */
+.intro {
+  text-align: center;
+  padding: 60px 80px 40px;
+}
+
+.intro-inner {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.intro h1 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  line-height: 1.3;
+  color: #1a1a1a;
+}
+
+.intro p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.7;
+}
+
+/* -- ABOUT CARDS -- */
+.about {
+  padding: 20px 80px 60px;
+}
+
+.about-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.card {
+  padding: 40px;
+  border-radius: 16px;
+}
+
+.mission {
+  background-color: #003838;
+  color: #fff;
+}
+
+.mission h2 {
+  color: #fff;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.mission p {
+  color: #cce8e2;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.why {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+}
+
+.why h2 {
+  color: #1a1a1a;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.why p {
+  color: #555;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+/* -- CONTACT -- */
+.contact {
+  padding: 60px 80px;
+  background-color: #f9f9f9;
+}
+
+.contact-header {
+  text-align: center;
+  max-width: 600px;
+  margin: 0 auto 50px;
+}
+
+.contact-header h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #1a1a1a;
+}
+
+.contact-header p {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.contact-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+.contact-form {
+  flex: 1;
+}
+
+.contact-form form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.row {
+  display: flex;
+  gap: 16px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: 100%;
+}
+
+.input-group label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.input-group input,
+.input-group textarea {
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+  font-size: 14px;
+  outline: none;
+  background: #fff;
+  font-family: 'Poppins', sans-serif;
+  transition: border-color 0.2s;
+  width: 100%;
+}
+
+.input-group input::placeholder,
+.input-group textarea::placeholder {
+  color: #9ca3af;
+}
+
+.input-group input:focus,
+.input-group textarea:focus {
+  border-color: #008565;
+}
+
+.input-group textarea {
+  height: 120px;
+  resize: none;
+}
+
+.contact-form button[type="submit"] {
+  background: #008565;
+  color: #fff;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  width: fit-content;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  font-family: 'Poppins', sans-serif;
+  transition: background 0.2s;
+}
+
+.contact-form button[type="submit"]:hover {
+  background: #006b52;
+}
+
+.contact-image {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact-image img {
+  width: 100%;
+  max-width: 460px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+
+/* ==============================================
+   RESPONSIVE - ABOUT PAGE
+   ============================================== */
+
+@media (max-width: 1024px) {
+
+  .intro,
+  .about,
+  .contact {
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+
+  /* IMPORTANT: .nav-container and .nav-links are
+     NOT touched here. Hamburger behaviour is owned
+     by global.css + navbar.js exclusively.       */
+
+  .intro {
+    padding: 40px 20px;
+  }
+
+  .intro h1 {
+    font-size: 26px;
+  }
+
+  .about {
+    padding: 20px 20px 40px;
+  }
+
+  .about-container {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 28px;
+  }
+
+  .contact {
+    padding: 40px 20px;
+  }
+
+  .contact-container {
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+
+  .contact-image {
+    width: 100%;
+  }
+
+  .contact-image img {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .intro h1 {
+    font-size: 22px;
+  }
+
+  .contact-header h2 {
+    font-size: 24px;
+  }
+}

@@ -1,0 +1,162 @@
+
+/* ---- PAGE INTRO HERO ---- */
+.page-hero {
+  background-color: #003838;
+  color: #fff;
+  padding: 80px 80px 60px;
+  text-align: center;
+}
+
+.page-hero-inner {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.page-hero h1 {
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.page-hero h1 span {
+  color: #2FE7AF;
+}
+
+.page-hero p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.75);
+}
+
+/* ---- FEATURES SECTION ---- */
+.features {
+  padding: 80px 80px;
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+
+.feature-card {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  border-radius: 16px;
+  padding: 48px;
+}
+
+.feature-card.reverse {
+  flex-direction: row-reverse;
+}
+
+/* Card colour themes */
+.feature-card:nth-child(1) {
+  border: 1px solid #008565;
+  background-color: #F5FFFB;
+}
+
+.feature-card:nth-child(2) {
+  border: 1px solid #F79009;
+  background-color: #FFFCF5;
+}
+
+.feature-card:nth-child(3) {
+  border: 1px solid #194185;
+  background-color: #EFF8FF;
+}
+
+.feature-text {
+  flex: 1;
+}
+
+.feature-text h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #1a1a1a;
+}
+
+.feature-text p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.feature-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.feature-image img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 12px;
+  object-fit: cover;
+}
+
+.image-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  width: 100%;
+  max-width: 400px;
+}
+
+.image-grid img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+
+
+@media (max-width: 1024px) {
+  .page-hero {
+    padding: 60px 40px 40px;
+  }
+
+  .features {
+    padding: 60px 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-hero {
+    padding: 40px 20px;
+  }
+
+  .page-hero h1 {
+    font-size: 28px;
+  }
+
+  .features {
+    padding: 40px 20px;
+  }
+
+  .feature-card,
+  .feature-card.reverse {
+    flex-direction: column;
+    padding: 28px;
+    gap: 24px;
+  }
+
+  .feature-image img,
+  .image-grid {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .page-hero h1 {
+    font-size: 24px;
+  }
+
+  .feature-text h2 {
+    font-size: 18px;
+  }
+}
